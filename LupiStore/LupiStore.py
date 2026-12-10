@@ -137,7 +137,7 @@ def run_app():
                 ui_signals.run_button_icon_changed.emit(
                 os.path.join(dirname(__file__), "images", "runing.png")
                 )
-                subprocess.Popen(["pyw", r"apps\ollama-python\main.py"])
+                subprocess.Popen(["pyw", r"apps\ollama-python\ollama-python\main.py"])
                 time.sleep(4.5)
                 ui_signals.run_button_icon_changed.emit(
                 os.path.join(dirname(__file__), "images", "minecraft-text (1).png")
@@ -146,7 +146,7 @@ def run_app():
                 ui_signals.run_button_icon_changed.emit(
                 os.path.join(dirname(__file__), "images", "runing.png")
                 )
-                subprocess.Popen(["pyw", r"apps\ollama-python\main.py"])
+                subprocess.Popen(["pyw", r"apps\ollama-python\ollama-python\main.py"])
             time.sleep(4.5)
             ui_signals.run_button_icon_changed.emit(
             os.path.join(dirname(__file__), "images", "minecraft-text (1).png")
