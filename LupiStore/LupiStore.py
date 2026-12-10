@@ -285,7 +285,7 @@ def update_lupi_store():
     urllib.request.urlretrieve(link_ui, "mainwindow.ui.new")
     urllib.request.urlretrieve(link_zip, "images.zip")
     with zipfile.ZipFile("images.zip", 'r') as zip_ref:
-        zip_ref.extractall(os.path.join(dirname(__file__), "images"))
+        zip_ref.extractall(dirname(__file__)
 
     widget("update").setText("Restarting LupiStore...")
     app.processEvents()
