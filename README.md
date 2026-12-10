@@ -17,7 +17,10 @@ LupiStore its an store for running OSS apps:
 *(Minecraft java Launcher, it Works)*
 
 ### Osu!Lazer
-*(IT WORKS!)*
+*(Rythm Game, it works)*
+
+### Ollama
+*(AI in your computer, it works)*
 
 ---
 
